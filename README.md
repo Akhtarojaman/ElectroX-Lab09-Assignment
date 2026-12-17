@@ -55,3 +55,26 @@ Session, Authentication, Registration and Security.
 
 Full marketplace, auction and exchange functionality
 is outside the scope of this individual assignment.
+
+## Application Screenshots
+
+### Login Page
+![Login](Screenshots/Login.png)
+
+### Registration Form
+![Registration](Screenshots/Registration.png)
+
+### Admin Dashboard
+![Admin Dashboard](Screenshots/AdminDashboard.png)
+
+### Customer Dashboard
+![Customer Dashboard](Screenshots/CustomerDashboard.png)
+
+### Super Admin Dashboard
+![Super Admin Dashboard](Screenshots/SuperAdminDashboard.png)
+
+### User Management
+![User Management](Screenshots/UserManagement.png)
+
+### SQL Injection Prevention
+![Security Testing](Screenshots/SecurityTesting.png)
