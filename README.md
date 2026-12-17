@@ -37,6 +37,10 @@
 ### Database
 Database Name: ElectroXDB
 
+### Database Schema Diagram
+
+![Database Schema](Screenshots/DatabaseSchema.png)
+
 Tables:
 - Users
 - Businesses
