@@ -56,6 +56,11 @@ Session, Authentication, Registration and Security.
 Full marketplace, auction and exchange functionality
 is outside the scope of this individual assignment.
 
+## Video Demonstration
+
+[Watch the ElectroX Lab 09 Demonstration]
+https://youtu.be/RX5T12pGtqM
+
 ## Application Screenshots
 
 ### Login Page
